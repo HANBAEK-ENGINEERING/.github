@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HANBAEK-ENGINEERING/.github/main/profile/logo.png" alt="한백엔지니어링" width="180">
-</p>
+<a href="https://hanbaekeng.com"><img src="https://raw.githubusercontent.com/HANBAEK-ENGINEERING/.github/main/profile/homepage.png" alt="한백엔지니어링 홈페이지" width="100%"></a>
 
 ## 한백엔지니어링
 
